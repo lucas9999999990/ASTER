@@ -1,0 +1,9 @@
+.venv/
+build/
+dist/
+__pycache__/
+*.pyc
+*.exe
+highscore.json
+assets/*temp*.png
+.vscode/
